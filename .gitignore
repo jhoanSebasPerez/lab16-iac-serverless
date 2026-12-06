@@ -1,0 +1,29 @@
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.backup
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Variables con valores reales (pueden contener account IDs, ARNs, secretos)
+*.tfvars
+*.tfvars.json
+
+# Lambda packages
+*.zip
+infra/modules/lambda/builds/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv/
+
+# macOS
+.DS_Store

@@ -1,0 +1,16 @@
+# Renombrar a terraform.tfvars y completar con los valores del ambiente.
+# Este archivo SÍ se versiona; terraform.tfvars NO (ver .gitignore).
+
+region      = "eu-west-1"
+project     = "lab16-iac"
+environment = "dev"
+
+lambda_timeout     = 30
+lambda_memory_size = 128
+log_retention_days = 14
+sqs_batch_size     = 10
+
+# ARN del rol IAM que asumirán las Lambdas.
+# En entornos con permisos IAM restringidos, usar un rol preexistente.
+# Dejar en null para que Terraform cree los roles automáticamente.
+lambda_role_arn = "arn:aws:iam::<ACCOUNT_ID>:role/<ROLE_NAME>"
